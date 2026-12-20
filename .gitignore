@@ -1,0 +1,14 @@
+/.cache/
+/dist/
+__pycache__/
+*.py[cod]
+*.blend*
+*.whl
+*.dll
+*.task
+*.zip
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

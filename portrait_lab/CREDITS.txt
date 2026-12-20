@@ -1,0 +1,25 @@
+Portrait Lab 0.1.0
+Original add-on code under GPL-3.0-or-later. See COPYING.
+The build includes source code for the Blender integration and fitting worker.
+
+MakeHuman Community hm08 body and adult targets, CC0
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+https://static.makehumancommunity.org/about/license.html
+Derived human.npz stores the body group and UV map, blended adult shapes
+and canonical landmark coordinates. Mesh credits include Data Collection AB,
+Joel Palmius, Jonas Hauquier, Manuel Bastioni and MakeHuman contributors.
+
+Google MediaPipe
+https://github.com/google-ai-edge/mediapipe
+https://pypi.org/project/mediapipe/1.5.0/
+https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model.obj
+The MediaPipe Authors. Apache License 2.0. See licenses/LICENSE and
+licenses/NOTICE, including notices for bundled dependencies. The Python
+package was reduced to face inference, with trimmed package initializers.
+Includes the Windows x64 library and DXCompiler from the published wheel.
+
+Face Landmarker model bundle from Google AI Edge
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+Unmodified float16 model v1. See the upstream model cards for intended uses.
+Third-party files retain their respective terms.
